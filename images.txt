@@ -1,1 +1,1 @@
-mysql/mysql:latest
+langgenius/dify-api:1.15.0
