@@ -1,1 +1,1 @@
-zhenghaoz/gorse-in-one
+images.hindsight.ai/hindsight:latest
